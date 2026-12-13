@@ -1,5 +1,9 @@
 # QC-02 · Post-quantum authentication
 
+[Quantum lab](https://github.com/alvarovillalbaa/quantum) · [Study results](https://github.com/alvarovillalbaa/quantum/blob/main/docs/synthesis/findings.md)
+
+[Scheduling](https://github.com/alvarovillalbaa/quantum-network-optimization) uses the signature delays to test whether a pass finishes on time.
+
 When could authenticating a classical transcript delay the release of
 modeled key material beyond a service deadline? Compare a scheduler that
 reserves authentication time with one that overlooks the cost. Apply
